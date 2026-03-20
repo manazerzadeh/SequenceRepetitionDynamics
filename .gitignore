@@ -1,0 +1,8 @@
+*.mat
+*.m
+data/
+Figs/
+sr1/
+sr1_miscs/
+.ipynb_checkpoints/
+.DS_Store
